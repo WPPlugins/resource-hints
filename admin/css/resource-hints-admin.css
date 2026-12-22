@@ -1,0 +1,39 @@
+/**
+ * Plugin screen of Resource Hints.
+ *
+ * The screen uses the WordPress admin styles: form-table, wp-list-table and
+ * the standard buttons. These rules only size the table columns.
+ */
+
+.resource-hints-table .column-rel,
+.resource-hints-table .column-status {
+	width: 7em;
+}
+
+.resource-hints-table .column-load-on {
+	width: 9em;
+}
+
+.resource-hints-table .column-created {
+	width: 10em;
+}
+
+.resource-hints-table .column-details {
+	width: 14em;
+}
+
+/* Long URLs and attribute values wrap instead of widening the table. */
+.resource-hints-table .column-href strong,
+.resource-hints-table .column-details code {
+	overflow-wrap: anywhere;
+}
+
+.resource-hints-table .column-details code {
+	display: inline-block;
+	margin: 0 4px 4px 0;
+}
+
+/* On small screens, core shows list-table rows as flex boxes, which would override hidden. */
+.resource-hints-table tr[hidden] {
+	display: none;
+}
